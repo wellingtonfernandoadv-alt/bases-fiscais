@@ -51,18 +51,18 @@ III;Cerveja, chope, refrigerante, água e outras bebidas;11;03.011.01;2202;2202;
 III;Cerveja, chope, refrigerante, água e outras bebidas;12;03.012.00;2106.90.10;21069010;Xarope ou extrato concentrado destinados ao preparo de refrigerante em máquina “pré-mix” ou “post-mix”, exceto o classificado no CEST 03.012.01;VIGENTE;;
 III;Cerveja, chope, refrigerante, água e outras bebidas;12;03.012.00;2106.90.10;21069010;Xarope ou extrato concentrado destinados ao preparo de refrigerante em máquina “pré-mix” ou “post-mix”;VIGENTE;;
 III;Cerveja, chope, refrigerante, água e outras bebidas;12.1;03.012.01;2106.90.10;21069010;Cápsula de refrigerante;VIGENTE;;
-III;Cerveja, chope, refrigerante, água e outras bebidas;13;03.013.00;2106.90;210690;Bebidas energéticas em lata;VIGENTE;;
-III;Cerveja, chope, refrigerante, água e outras bebidas;13;03.013.00;2202.99.00;22029900;Bebidas energéticas em lata;VIGENTE;;
-III;Cerveja, chope, refrigerante, água e outras bebidas;13.1;03.013.01;2106.90;210690;Bebidas energéticas em embalagem PET;VIGENTE;;
-III;Cerveja, chope, refrigerante, água e outras bebidas;13.1;03.013.01;2202.99.00;22029900;Bebidas energéticas em embalagem PET;VIGENTE;;
-III;Cerveja, chope, refrigerante, água e outras bebidas;13.2;03.013.02;2106.90;210690;Bebidas energéticas em vidro;VIGENTE;;
-III;Cerveja, chope, refrigerante, água e outras bebidas;13.2;03.013.02;2202.99.00;22029900;Bebidas energéticas em vidro;VIGENTE;;
+III;Cerveja, chope, refrigerante, água e outras bebidas;13;03.013.00;2106.90;210690;Bebidas energéticas em lata;REVOGADO;Portaria SRE-54/26;2027-04-01
+III;Cerveja, chope, refrigerante, água e outras bebidas;13;03.013.00;2202.99.00;22029900;Bebidas energéticas em lata;REVOGADO;Portaria SRE-54/26;2027-04-01
+III;Cerveja, chope, refrigerante, água e outras bebidas;13.1;03.013.01;2106.90;210690;Bebidas energéticas em embalagem PET;REVOGADO;Portaria SRE-54/26;2027-04-01
+III;Cerveja, chope, refrigerante, água e outras bebidas;13.1;03.013.01;2202.99.00;22029900;Bebidas energéticas em embalagem PET;REVOGADO;Portaria SRE-54/26;2027-04-01
+III;Cerveja, chope, refrigerante, água e outras bebidas;13.2;03.013.02;2106.90;210690;Bebidas energéticas em vidro;REVOGADO;Portaria SRE-54/26;2027-04-01
+III;Cerveja, chope, refrigerante, água e outras bebidas;13.2;03.013.02;2202.99.00;22029900;Bebidas energéticas em vidro;REVOGADO;Portaria SRE-54/26;2027-04-01
 III;Cerveja, chope, refrigerante, água e outras bebidas;13;03.013.00;2106.90;210690;Bebidas energéticas em embalagem com capacidade inferior a 600ml;VIGENTE;;
 III;Cerveja, chope, refrigerante, água e outras bebidas;13;03.013.00;2202.99.00;22029900;Bebidas energéticas em embalagem com capacidade inferior a 600ml;VIGENTE;;
 III;Cerveja, chope, refrigerante, água e outras bebidas;14;03.014.00;2106.90;210690;Bebidas energéticas em embalagem com capacidade igual ou superior a 600ml;REVOGADO;Portaria CAT-57/21;2021-08-07
 III;Cerveja, chope, refrigerante, água e outras bebidas;14;03.014.00;2202.99.00;22029900;Bebidas energéticas em embalagem com capacidade igual ou superior a 600ml;REVOGADO;Portaria CAT-57/21;2021-08-07
-III;Cerveja, chope, refrigerante, água e outras bebidas;15;03.015.00;2106.90;210690;Bebidas hidroeletrolíticas;VIGENTE;;
-III;Cerveja, chope, refrigerante, água e outras bebidas;15;03.015.00;2202.99.00;22029900;Bebidas hidroeletrolíticas;VIGENTE;;
+III;Cerveja, chope, refrigerante, água e outras bebidas;15;03.015.00;2106.90;210690;Bebidas hidroeletrolíticas;REVOGADO;Portaria SRE-54/26;2027-04-01
+III;Cerveja, chope, refrigerante, água e outras bebidas;15;03.015.00;2202.99.00;22029900;Bebidas hidroeletrolíticas;REVOGADO;Portaria SRE-54/26;2027-04-01
 III;Cerveja, chope, refrigerante, água e outras bebidas;15;03.015.00;2106.90;210690;Bebidas hidroeletrolíticas (isotônicas) em embalagem com capacidade inferior a 600ml;VIGENTE;;
 III;Cerveja, chope, refrigerante, água e outras bebidas;15;03.015.00;2202.99.00;22029900;Bebidas hidroeletrolíticas (isotônicas) em embalagem com capacidade inferior a 600ml;VIGENTE;;
 III;Cerveja, chope, refrigerante, água e outras bebidas;16;03.016.00;2106.90;210690;Bebidas hidroeletrolíticas (isotônicas) em embalagem com capacidade igual ou superior a 600ml;REVOGADO;Portaria CAT-57/21;2021-08-07
@@ -526,7 +526,7 @@ XVI;Produtos da indústria alimentícia;1;17.001.00;1704.90.10;17049010;Chocolat
 XVI;Produtos da indústria alimentícia;1;17.001.00;1704.90.10;17049010;Chocolate branco, em embalagens de conteúdo inferior ou igual a 1 kg, excluídos os ovos de páscoa de chocolate.;VIGENTE;;
 XVI;Produtos da indústria alimentícia;1.1;17.001.01;1704.90.10;17049010;Chocolate branco, em embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg, exceto os classificados nos CEST 17.005.00;VIGENTE;;
 XVI;Produtos da indústria alimentícia;2;17.002.00;1806.31.10;18063110;Chocolates, em tabletes, barras ou paus, recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 1 kg;VIGENTE;;
-XVI;Produtos da indústria alimentícia;2;17.002.01;1806.31.10;18063110;Chocolates, em tabletes, barras ou paus, recheados, em recipientes ou embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg;VIGENTE;;
+XVI;Produtos da indústria alimentícia;2.1;17.002.01;1806.31.10;18063110;Chocolates, em tabletes, barras ou paus, recheados, em recipientes ou embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg;VIGENTE;;
 XVI;Produtos da indústria alimentícia;2;17.002.00;1806.31.10;18063110;Chocolates contendo cacau, em embalagens de conteúdo inferior ou igual a 1 kg;VIGENTE;;
 XVI;Produtos da indústria alimentícia;2;17.002.00;1806.31.20;18063120;Chocolates contendo cacau, em embalagens de conteúdo inferior ou igual a 1 kg;VIGENTE;;
 XVI;Produtos da indústria alimentícia;3;17.003.00;1806.32.10;18063210;Chocolates, em tabletes, barras ou paus, não recheados, em recipientes ou embalagens imediatas de conteúdo inferior ou igual a 2 kg;VIGENTE;;
@@ -535,7 +535,7 @@ XVI;Produtos da indústria alimentícia;3;17.003.00;1806.32.20;18063220;Chocolat
 XVI;Produtos da indústria alimentícia;4;17.004.00;1806.90.00;18069000;Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados nos CEST 17.005.01, 17.006.00, 17.006.02, 17.007.00 e 17.109.00;VIGENTE;;
 XVI;Produtos da indústria alimentícia;4;17.004.00;1806.90.00;18069000;Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados nos CEST 17.005.01, 17.006.00, 17.006.02 e 17.007.00;VIGENTE;;
 XVI;Produtos da indústria alimentícia;4;17.004.00;1806.90.00;18069000;Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo inferior ou igual a 1 kg, excluídos os achocolatados em pó e ovos de páscoa de chocolate.;VIGENTE;;
-XVI;Produtos da indústria alimentícia;4;17.004.01;1806.90.00;18069000;Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg, exceto os classificados nos CEST 17.005.01, 17.006.00, 17.006.02 e 17.007.00;VIGENTE;;
+XVI;Produtos da indústria alimentícia;4.1;17.004.01;1806.90.00;18069000;Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo superior a 1 kg e inferior ou igual a 2 kg, exceto os classificados nos CEST 17.005.01, 17.006.00, 17.006.02 e 17.007.00;VIGENTE;;
 XVI;Produtos da indústria alimentícia;5;17.005.00;1704.90.10;17049010;Ovos de páscoa de chocolate branco;REVOGADO;Portaria CAT-91/21;2022-01-01
 XVI;Produtos da indústria alimentícia;6;17.005.01;1806.90.00;18069000;Ovos de páscoa de chocolate;REVOGADO;Portaria CAT-91/21;2022-01-01
 XVI;Produtos da indústria alimentícia;7;17.006.00;1806.90.00;18069000;Achocolatados em pó, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados no CEST 17.006.02;VIGENTE;;
