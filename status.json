@@ -1,5 +1,5 @@
 {
- "verificado_em": "2026-12-08T18:15",
+ "verificado_em": "2026-12-09T20:57",
  "pacote_novo": false,
  "versao": "2026.11.30-1911",
  "bases": [
@@ -37,9 +37,10 @@
   {
    "base": "ibscbs",
    "nome": "IBS/CBS (Conformidade Fácil)",
-   "ok": false,
-   "erro": "RuntimeError: Página sem a tabela (dadosOriginais): o layout do portal mudou?",
-   "registros": 184
+   "ok": true,
+   "mudou": false,
+   "registros": 184,
+   "antes": 184
   }
  ]
 }
