@@ -1,15 +1,14 @@
 {
- "verificado_em": "2026-12-11T23:18",
+ "verificado_em": "2026-12-12T22:00",
  "pacote_novo": false,
  "versao": "2026.11.30-1911",
  "bases": [
   {
    "base": "cat68",
    "nome": "Portaria CAT 68/2019",
-   "ok": true,
-   "mudou": false,
-   "registros": 1049,
-   "antes": 1049
+   "ok": false,
+   "erro": "URLError: <urlopen error [Errno 111] Connection refused>",
+   "registros": 1049
   },
   {
    "base": "cest",
