@@ -1,7 +1,7 @@
 {
- "verificado_em": "2026-12-13T21:41",
- "pacote_novo": false,
- "versao": "2026.11.30-1911",
+ "verificado_em": "2026-12-15T03:22",
+ "pacote_novo": true,
+ "versao": "2026.12.15-0322",
  "bases": [
   {
    "base": "cat68",
@@ -22,7 +22,7 @@
    "base": "ncm",
    "nome": "Tabela NCM",
    "ok": true,
-   "mudou": false,
+   "mudou": true,
    "registros": 15157,
    "antes": 15157
   },
