@@ -1,5 +1,5 @@
 {
- "verificado_em": "2026-12-16T01:13",
+ "verificado_em": "2026-12-16T16:22",
  "pacote_novo": false,
  "versao": "2026.12.15-0322",
  "bases": [
@@ -21,9 +21,10 @@
   {
    "base": "ncm",
    "nome": "Tabela NCM",
-   "ok": false,
-   "erro": "KeyError: 'Nomenclaturas'",
-   "registros": 15157
+   "ok": true,
+   "mudou": false,
+   "registros": 15157,
+   "antes": 15157
   },
   {
    "base": "monofasico",
