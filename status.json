@@ -1,5 +1,5 @@
 {
- "verificado_em": "2026-12-24T13:14",
+ "verificado_em": "2026-12-25T13:26",
  "pacote_novo": false,
  "versao": "2026.12.15-0322",
  "bases": [
@@ -21,10 +21,9 @@
   {
    "base": "ncm",
    "nome": "Tabela NCM",
-   "ok": true,
-   "mudou": false,
-   "registros": 15157,
-   "antes": 15157
+   "ok": false,
+   "erro": "URLError: <urlopen error timed out>",
+   "registros": 15157
   },
   {
    "base": "monofasico",
