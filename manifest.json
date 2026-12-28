@@ -1,11 +1,11 @@
 {
  "formato": 1,
- "versao": "2026.12.15-0322",
- "gerado_em": "2026-12-15T03:22",
+ "versao": "2026.12.28-1654",
+ "gerado_em": "2026-12-28T16:54",
  "arquivo": "bases.json.gz",
- "tamanho": 417403,
- "sha256": "a201babce37f44c04746b890f95fea6e4e93bfc5c3fcc7815151dd8f61b6be24",
- "conteudo_sha256": "e1b7fd1d26249a69c59ed9bfbcada6bac91f69bf4faca1362121f17e5bf3b61e",
+ "tamanho": 430039,
+ "sha256": "b990394c0e3f44a285974958ccff151490ef1c51719ea4380087639ff5401be0",
+ "conteudo_sha256": "c44e780f6ff1acdf739f284358989b0ccc52e0955545f5cc7d8dd4656f0f0632",
  "bases": {
   "cat68": {
    "nome": "Portaria CAT 68/2019 (ICMS-ST SP)",
@@ -30,13 +30,13 @@
   },
   "ibscbs": {
    "nome": "IBS/CBS — classificação tributária (Conformidade Fácil)",
-   "registros": 173,
-   "atualizado_em": "2026-10-30T12:44"
+   "registros": 182,
+   "atualizado_em": "2026-12-28T16:54"
   },
   "ibscbs_itens": {
    "nome": "IBS/CBS — NCM e NBS por cClassTrib (anexos da LC 214)",
-   "registros": 4728,
-   "atualizado_em": "2026-10-30T12:44"
+   "registros": 5917,
+   "atualizado_em": "2026-12-28T16:54"
   }
  }
 }

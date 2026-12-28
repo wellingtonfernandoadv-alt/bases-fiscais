@@ -1,10 +1,20 @@
 {
- "atualizado_em": "2026-10-30T12:44",
+ "atualizado_em": "2026-12-28T16:54",
  "fonte": "https://dfe-portal.svrs.rs.gov.br/Cff/ClassificacaoTributaria",
- "cclasstrib": 173,
- "ncm": 4174,
+ "cclasstrib": 182,
+ "ncm": 5363,
  "nbs": 554,
- "publicacao_mais_recente": "2026-10-30",
- "incluidos": [],
+ "publicacao_mais_recente": "2026-12-01",
+ "incluidos": [
+  "200057",
+  "200058",
+  "200059",
+  "410038",
+  "410039",
+  "510002",
+  "550030",
+  "550031",
+  "820010"
+ ],
  "excluidos": []
 }
