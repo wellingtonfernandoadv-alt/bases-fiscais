@@ -1,6 +1,6 @@
 {
- "verificado_em": "2026-12-28T16:54",
- "pacote_novo": true,
+ "verificado_em": "2026-12-29T14:01",
+ "pacote_novo": false,
  "versao": "2026.12.28-1654",
  "bases": [
   {
@@ -37,9 +37,9 @@
    "base": "ibscbs",
    "nome": "IBS/CBS (Conformidade Fácil)",
    "ok": true,
-   "mudou": true,
+   "mudou": false,
    "registros": 193,
-   "antes": 184
+   "antes": 193
   }
  ]
 }
